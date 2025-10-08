@@ -1,5 +1,4 @@
 " Use the desert theme
-set background=dark
 colorscheme desert
 
 " Make Vim more useful
@@ -35,7 +34,7 @@ syntax on
 " Make tabs as wide as four spaces
 set tabstop=4
 " Show “invisible” characters
-set listchars=tab:▸\ ,trail:·,eol:¬,nbsp:_
+set listchars=tab:→\ ,trail:·,eol:¬,precedes:«,extends:»
 set list
 " Highlight searches
 set hlsearch
