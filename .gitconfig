@@ -98,6 +98,10 @@
 
 	textconv = hexdump -v -C
 
+[init]
+
+	defaultBranch = main
+
 [pretty]
 
 	basic = "%C(magenta)%h%C(red)%d %C(reset)%s %C(green)%ar %C(yellow)(%an)"
